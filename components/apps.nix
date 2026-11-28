@@ -50,6 +50,7 @@ in
       spotify
       telegram-desktop
       threema-desktop
+      thunderbird
       wireshark
       wl-clipboard
       xsel
