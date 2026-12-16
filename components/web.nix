@@ -3,6 +3,5 @@
     nodejs
     yarn
     pnpm
-    jetbrains.webstorm
   ];
 }
